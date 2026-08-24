@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <title>System Status | Capstone</title>
+
+  <link
+    rel="stylesheet"
+    href="../css/global.css"
+  />
+
+  <link
+    rel="stylesheet"
+    href="../css/components.css"
+  />
+
+</head>
+
+<body>
+
+  <header class="site-header">
+
+    <div class="container navbar">
+
+      <a
+        href="../index.html"
+        class="logo"
+      >
+        Capstone
+      </a>
+
+      <nav>
+
+        <ul class="nav-links">
+
+          <li>
+            <a href="../index.html">
+              Home
+            </a>
+          </li>
+
+          <li>
+            <a href="./dashboard.html">
+              Dashboard
+            </a>
+          </li>
+
+          <li>
+            <a href="./about.html">
+              About
+            </a>
+          </li>
+
+          <li>
+            <a href="./health.html">
+              System Status
+            </a>
+          </li>
+
+        </ul>
+
+      </nav>
+
+    </div>
+
+  </header>
+
+  <main>
+
+    <div class="container">
+
+      <h1 class="page-heading">
+        System Status
+      </h1>
+
+      <div class="card">
+
+        <h2>API Health Check</h2>
+
+        <p>
+          This page fetches live information
+          from the Node.js API.
+        </p>
+
+        <p
+          id="status"
+          class="status"
+        >
+          Checking server...
+        </p>
+
+        <div
+          id="healthDetails"
+          class="health-details"
+        ></div>
+
+        <button
+          id="refreshButton"
+          class="button"
+          type="button"
+        >
+          Check Again
+        </button>
+
+      </div>
+
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+
+    <div class="container">
+
+      <p>
+        Capstone Project
+      </p>
+
+    </div>
+
+  </footer>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/health.js"></script>
+
+</body>
+
+</html>
